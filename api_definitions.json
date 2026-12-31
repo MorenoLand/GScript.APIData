@@ -54457,51 +54457,59 @@
     "name": "playersays",
     "type": "function",
     "params": [
-      "text..."
+      "index or text",
+      "text"
     ],
     "returns": "boolean",
     "scope": "serverside",
-    "description": "GS1: whether the current player's chat, trimmed, is the text, case ignored (if (playerchats && strequals(#c, text))).",
+    "description": "GS1: whether a player's chat, trimmed, is the text, case ignored: playersays(text) for the current player, playersays(index, text) for that player of the level, or the NPC itself with -1.",
     "example": "",
     "class": "Global",
-    "signature": "playersays(text...?)",
+    "signature": "playersays(index or text, text?)",
     "paramTypes": [
-      "...object"
+      "object",
+      "string"
     ],
     "optional": [
-      "text..."
+      "text"
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-old-gs1-names",
     "members": [
       {
         "type": "function",
         "params": [
-          "text..."
+          "index or text",
+          "text"
         ],
         "returns": "boolean",
         "scope": "serverside",
-        "description": "GS1: whether the current player's chat, trimmed, is the text, case ignored (if (playerchats && strequals(#c, text))).",
+        "description": "GS1: whether a player's chat, trimmed, is the text, case ignored: playersays(text) for the current player, playersays(index, text) for that player of the level, or the NPC itself with -1.",
         "class": "Global",
-        "signature": "playersays(text...?)",
+        "signature": "playersays(index or text, text?)",
         "paramTypes": [
-          "...object"
+          "object",
+          "string"
         ],
         "optional": [
-          "text..."
+          "text"
         ],
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-old-gs1-names"
       },
       {
         "type": "function",
         "params": [
+          "index",
           "text"
         ],
         "returns": "object",
         "scope": "serverside",
-        "description": "Whether the player said exactly this. Belongs into if (playerchats).",
+        "description": "Whether the player said exactly this. Belongs into if (playerchats). With an index before the text: that player of the level, or the NPC itself with -1.",
         "class": "GS1",
-        "signature": "playersays(text)",
-        "docs": "https://alpaxis.net/docs?p=gs1/functions"
+        "signature": "playersays(index?, text)",
+        "docs": "https://alpaxis.net/docs?p=gs1/functions",
+        "optional": [
+          "index"
+        ]
       }
     ]
   },
@@ -54509,51 +54517,59 @@
     "name": "playersays2",
     "type": "function",
     "params": [
-      "text..."
+      "index or text",
+      "text"
     ],
     "returns": "boolean",
     "scope": "serverside",
-    "description": "GS1: whether the current player's chat holds the text, case ignored.",
+    "description": "GS1: whether a player's chat holds the text, case ignored: playersays2(text) for the current player, playersays2(index, text) for that player of the level, or the NPC itself with -1.",
     "example": "",
     "class": "Global",
-    "signature": "playersays2(text...?)",
+    "signature": "playersays2(index or text, text?)",
     "paramTypes": [
-      "...object"
+      "object",
+      "string"
     ],
     "optional": [
-      "text..."
+      "text"
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-old-gs1-names",
     "members": [
       {
         "type": "function",
         "params": [
-          "text..."
+          "index or text",
+          "text"
         ],
         "returns": "boolean",
         "scope": "serverside",
-        "description": "GS1: whether the current player's chat holds the text, case ignored.",
+        "description": "GS1: whether a player's chat holds the text, case ignored: playersays2(text) for the current player, playersays2(index, text) for that player of the level, or the NPC itself with -1.",
         "class": "Global",
-        "signature": "playersays2(text...?)",
+        "signature": "playersays2(index or text, text?)",
         "paramTypes": [
-          "...object"
+          "object",
+          "string"
         ],
         "optional": [
-          "text..."
+          "text"
         ],
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-old-gs1-names"
       },
       {
         "type": "function",
         "params": [
+          "index",
           "text"
         ],
         "returns": "object",
         "scope": "serverside",
-        "description": "Whether the text is part of what the player said.",
+        "description": "Whether the text is part of what the player said. With an index before the text: that player of the level, or the NPC itself with -1.",
         "class": "GS1",
-        "signature": "playersays2(text)",
-        "docs": "https://alpaxis.net/docs?p=gs1/functions"
+        "signature": "playersays2(index?, text)",
+        "docs": "https://alpaxis.net/docs?p=gs1/functions",
+        "optional": [
+          "index"
+        ]
       }
     ]
   },
