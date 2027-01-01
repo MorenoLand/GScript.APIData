@@ -44120,7 +44120,7 @@
     "returns": "array",
     "scope": "serverside",
     "description": "The NPCs in the level.",
-    "example": "temp.list = level.npcs;            // NPCs of a level (on a gmap: of all its levels, ordered by id)",
+    "example": "temp.list = level.npcs;            // NPCs of a level (on a gmap: of all its levels, the newest last)",
     "class": "Level",
     "signature": "npcs",
     "readOnly": true,
