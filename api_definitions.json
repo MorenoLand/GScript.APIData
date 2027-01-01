@@ -13154,8 +13154,8 @@
       "b"
     ],
     "returns": "void",
-    "scope": "clientside",
-    "description": "Does nothing visible.",
+    "scope": "global",
+    "description": "Copies every variable whose name starts with the first path to the second path, with the rest of its name: copystrings this.room_,thiso.room_; copies this.room_1 to thiso.room_1. On the client it does nothing visible.",
     "example": "",
     "class": "Global",
     "signature": "copystrings(a, b)",
@@ -13185,12 +13185,29 @@
       {
         "type": "function",
         "params": [
+          "a",
+          "b"
+        ],
+        "returns": "void",
+        "scope": "serverside",
+        "description": "Copies every variable whose name starts with the first path to the second path, with the rest of its name: copystrings this.room_,thiso.room_; copies this.room_1 to thiso.room_1.",
+        "class": "Global",
+        "signature": "copystrings(a, b)",
+        "paramTypes": [
+          "string",
+          "string"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-functions"
+      },
+      {
+        "type": "function",
+        "params": [
           "from",
           "to"
         ],
         "returns": "void",
-        "scope": "clientside",
-        "description": "Does nothing visible.",
+        "scope": "global",
+        "description": "Copies every variable whose name starts with the first path to the second path, with the rest of its name: copystrings this.room_,thiso.room_; copies this.room_1 to thiso.room_1. On the client it does nothing visible.",
         "class": "GS1",
         "signature": "copystrings from, to;",
         "docs": "https://alpaxis.net/docs?p=gs1/commands#h-variables-texts-and-lists"
@@ -85666,7 +85683,7 @@
         ],
         "returns": "void",
         "scope": "clientside",
-        "description": "Splits a text into lines of at most that many characters, into tokens.",
+        "description": "Breaks a text into lines of at most width characters. A line may break at a space and at the characters of breaks. The lines are in #t(0), #t(1) and so on; tokenscount is their number.",
         "class": "GS1",
         "signature": "wraptext width, breaks, text;",
         "docs": "https://alpaxis.net/docs?p=gs1/commands#h-screen-camera-and-map"
@@ -85727,7 +85744,7 @@
         ],
         "returns": "void",
         "scope": "clientside",
-        "description": "The same with a width in pixels.",
+        "description": "The same with a width in pixels; zoom is the size of the text, as changeimgzoom takes it.",
         "class": "GS1",
         "signature": "wraptext2 width, zoom, breaks, text;",
         "docs": "https://alpaxis.net/docs?p=gs1/commands#h-screen-camera-and-map"
@@ -94420,14 +94437,14 @@
     "name": "getflagkeys",
     "type": "function",
     "params": [
-      "start"
+      "path"
     ],
-    "returns": "object",
-    "scope": "global",
-    "description": "Read by the compiler only.",
+    "returns": "array",
+    "scope": "serverside",
+    "description": "Names of the variables that start with a path, without the path and sorted; those that are numbers come as numbers: getflagkeys(this.quest_).",
     "example": "",
     "class": "GS1",
-    "signature": "getflagkeys(start)",
+    "signature": "getflagkeys(path)",
     "docs": "https://alpaxis.net/docs?p=gs1/functions"
   },
   "getnpc": {
