@@ -50729,6 +50729,21 @@
     "signature": "onServerLogin()",
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-events"
   },
+  "onServerUpdatePushed": {
+    "name": "onServerUpdatePushed",
+    "type": "event",
+    "params": [
+      "version",
+      "seconds"
+    ],
+    "returns": "void",
+    "scope": "serverside",
+    "description": "The network has a newer build for this server (Control-NPC only). Parameters: The version, and the seconds until the server installs it and restarts, or -1 when it does not do so by itself.",
+    "example": "",
+    "class": "Global",
+    "signature": "onServerUpdatePushed(version, seconds)",
+    "docs": "https://alpaxis.net/docs?p=gs2/server-events#h-events-of-the-control-npc-only"
+  },
   "onServerWarp": {
     "name": "onServerWarp",
     "type": "event",
