@@ -5147,6 +5147,19 @@
     "signature": "append3d(mesh, x, y, z)",
     "docs": "https://alpaxis.net/docs?p=gsx/3d-meshes#h-changing-and-cutting"
   },
+  "application::frameupdated": {
+    "name": "application::frameupdated",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "whether a picture was drawn since onUpdate ran last; for work that is needed once per picture (client 7.048)",
+    "example": "function onUpdate(seconds) {\n  if (!application::frameupdated) return;\n  this.frames++;\n}",
+    "class": "Global",
+    "signature": "application::frameupdated",
+    "readOnly": true,
+    "docs": "https://alpaxis.net/docs?p=gsx/on-update"
+  },
   "applicationid": {
     "name": "applicationid",
     "type": "variable",
@@ -6030,6 +6043,36 @@
     "signature": "attachTerrain(name)",
     "docs": "https://alpaxis.net/docs?p=gsx/3d-scenes#h-terraineditor"
   },
+  "attachtohand": {
+    "name": "attachtohand",
+    "type": "function",
+    "params": [
+      "part",
+      "hand",
+      "x",
+      "y",
+      "z"
+    ],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "lets a hand hold a part this client added, at a place seen from the hand; without a place it stays as it is to the hand now, and of a place given in part the missing numbers are 0; false for other parts; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "function onVRGrab(hand, part) {\n  if (part == this.cube) attachtohand(part, hand);\n}",
+    "class": "Global",
+    "signature": "attachtohand(part, hand, x?, y?, z?)",
+    "paramTypes": [
+      "object",
+      "string",
+      "float",
+      "float",
+      "float"
+    ],
+    "optional": [
+      "x",
+      "y",
+      "z"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-things-in-the-hands"
+  },
   "attachtoowner": {
     "name": "attachtoowner",
     "type": "variable",
@@ -6809,7 +6852,7 @@
     "returns": "void",
     "scope": "global",
     "description": "Blocking on / off (server is told). blockagainlocal(), dontblocklocal() do it on this client only.",
-    "example": "",
+    "example": "level.tilelayers[1].blockagain();",
     "class": "TServerNPC",
     "signature": "blockagain()",
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-tservernpc",
@@ -6833,6 +6876,26 @@
         "class": "NPC",
         "signature": "NPC.blockagain()",
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-npc"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "void",
+        "scope": "clientside",
+        "description": "Makes the blocking tiles of the layer stop this client's player again: tilelayers[1].blockagain(). Client 7.048 and later.",
+        "class": "TTilesLayer",
+        "signature": "TTilesLayer.blockagain()",
+        "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "void",
+        "scope": "serverside",
+        "description": "Makes the blocking tiles of the layer stop everyone again: level.tilelayers[1].blockagain(). Only on .apx levels and .apm maps.",
+        "class": "Tile layer",
+        "signature": "Tile layer.blockagain()",
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-tile-layer"
       },
       {
         "type": "function",
@@ -6924,6 +6987,43 @@
       "float"
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
+  },
+  "blocks": {
+    "name": "blocks",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "global",
+    "description": "Whether the blocking tiles of the layer stop movement and light, on this client only. Water, chairs and the other tile types work either way. Client 7.048 and later.",
+    "example": "level.tilelayers[1].blocks = false;",
+    "class": "TTilesLayer",
+    "signature": "blocks",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer",
+    "members": [
+      {
+        "type": "variable",
+        "params": [],
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "Whether the blocking tiles of the layer stop movement and light, on this client only. Water, chairs and the other tile types work either way. Client 7.048 and later.",
+        "class": "TTilesLayer",
+        "signature": "TTilesLayer.blocks",
+        "readOnly": false,
+        "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer"
+      },
+      {
+        "type": "variable",
+        "params": [],
+        "returns": "boolean",
+        "scope": "serverside",
+        "description": "Whether blocking tiles of the layer stop movement and light, true unless the level's file says blocks=no; it is changed as red is. Water, chairs and the other tile types work either way.",
+        "class": "Tile layer",
+        "signature": "Tile layer.blocks",
+        "readOnly": false,
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-tile-layer"
+      }
+    ]
   },
   "blue": {
     "name": "blue",
@@ -15892,7 +15992,7 @@
     "returns": "void",
     "scope": "global",
     "description": "Blocking on / off (server is told). blockagainlocal(), dontblocklocal() do it on this client only.",
-    "example": "",
+    "example": "level.tilelayers[1].dontblock();",
     "class": "TServerNPC",
     "signature": "dontblock()",
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-tservernpc",
@@ -15916,6 +16016,26 @@
         "class": "NPC",
         "signature": "NPC.dontblock()",
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-npc"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "void",
+        "scope": "clientside",
+        "description": "Lets this client's player walk through the blocking tiles of the layer, which stays drawn where it is: tilelayers[1].dontblock(). Water, chairs and the other tile types go on working. Client 7.048 and later.",
+        "class": "TTilesLayer",
+        "signature": "TTilesLayer.dontblock()",
+        "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "void",
+        "scope": "serverside",
+        "description": "Lets everyone walk through the blocking tiles of the layer, which stays drawn where it is, until the level is loaded again or blockagain is called: level.tilelayers[1].dontblock(). Water, chairs and the other tile types go on working. Only on .apx levels and .apm maps.",
+        "class": "Tile layer",
+        "signature": "Tile layer.dontblock()",
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-tile-layer"
       },
       {
         "type": "function",
@@ -29121,6 +29241,19 @@
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-movieclip"
   },
+  "grab": {
+    "name": "grab",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "serverside",
+    "description": "Whether players with a headset can take the part into a hand with the grip; onPlayerGrabs3d and onPlayerDrops3d run for it.",
+    "example": "this.grab = true;",
+    "class": "3D part",
+    "signature": "grab",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-3d-part"
+  },
   "gradientcolor": {
     "name": "gradientcolor",
     "type": "variable",
@@ -29349,6 +29482,32 @@
     "signature": "gridSize",
     "readOnly": false,
     "docs": "https://alpaxis.net/docs?p=gsx/3d-scenes#h-worldeditor"
+  },
+  "gripat": {
+    "name": "gripat",
+    "type": "variable",
+    "params": [],
+    "returns": "string",
+    "scope": "serverside",
+    "description": "Where the part is seen from the grip of the hand that takes it, \"x,y,z\" in meters; empty for as it was to the hand.",
+    "example": "this.gripat = \"0,0.1,0\";",
+    "class": "3D part",
+    "signature": "gripat",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-3d-part"
+  },
+  "gripturn": {
+    "name": "gripturn",
+    "type": "variable",
+    "params": [],
+    "returns": "string",
+    "scope": "serverside",
+    "description": "How the part is turned in the hand that takes it, \"turnx,turny,turnz\" in degrees; empty for as it was to the hand.",
+    "example": "this.gripturn = \"0,0,90\";",
+    "class": "3D part",
+    "signature": "gripturn",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-3d-part"
   },
   "ground3d": {
     "name": "ground3d",
@@ -36004,6 +36163,18 @@
     "signature": "justify",
     "readOnly": false,
     "docs": "https://alpaxis.net/docs?p=gs2/all-gui-controls#h-guicontrolprofile"
+  },
+  "keepalive": {
+    "name": "keepalive",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "this.keepalive = true of a weapon or NPC turns on its event onUpdate, which then runs in every turn of the client; false turns it off (client 7.048)",
+    "example": "function onCreated() {\n  this.keepalive = true;\n}",
+    "class": "Global",
+    "signature": "this.keepalive",
+    "docs": "https://alpaxis.net/docs?p=gsx/on-update"
   },
   "key": {
     "name": "key",
@@ -48255,6 +48426,23 @@
       }
     ]
   },
+  "onPlayerDrops3d": {
+    "name": "onPlayerDrops3d",
+    "type": "event",
+    "params": [
+      "hand"
+    ],
+    "returns": "void",
+    "scope": "serverside",
+    "description": "in the script of a part with grab, when the hand of a player with a headset lets go of it: left or right; player is that player, null when that one is no longer in the map",
+    "example": "function onPlayerDrops3d(hand) {\n  this.label = \"\";\n}",
+    "class": "3D part",
+    "signature": "onPlayerDrops3d(hand)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-events"
+  },
   "onPlayerEndsReading": {
     "name": "onPlayerEndsReading",
     "type": "event",
@@ -48392,6 +48580,23 @@
         "docs": "https://alpaxis.net/docs?p=gsx/3d-character#h-other-players"
       }
     ]
+  },
+  "onPlayerGrabs3d": {
+    "name": "onPlayerGrabs3d",
+    "type": "event",
+    "params": [
+      "hand"
+    ],
+    "returns": "void",
+    "scope": "serverside",
+    "description": "in the script of a part with grab, when a player with a headset takes it into a hand: left or right; player is that player",
+    "example": "function onPlayerGrabs3d(hand) {\n  this.label = player.nick;\n}",
+    "class": "3D part",
+    "signature": "onPlayerGrabs3d(hand)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-events"
   },
   "onPlayerHurt": {
     "name": "onPlayerHurt",
@@ -48954,6 +49159,30 @@
         "docs": "https://alpaxis.net/docs?p=gs2/client-events#h-object-events"
       }
     ]
+  },
+  "onPlayerVREnd": {
+    "name": "onPlayerVREnd",
+    "type": "event",
+    "params": [],
+    "returns": "void",
+    "scope": "serverside",
+    "description": "in every script of the 3D map, when a player put the headset away and stays in the map; player is that player",
+    "example": "function onPlayerVREnd() {\n  echo(player.account);\n}",
+    "class": "Global",
+    "signature": "onPlayerVREnd()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-events"
+  },
+  "onPlayerVRStart": {
+    "name": "onPlayerVRStart",
+    "type": "event",
+    "params": [],
+    "returns": "void",
+    "scope": "serverside",
+    "description": "in every script of the 3D map, when a player sees it in a headset now; player is that player",
+    "example": "function onPlayerVRStart() {\n  echo(player.account);\n}",
+    "class": "Global",
+    "signature": "onPlayerVRStart()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-events"
   },
   "onPM": {
     "name": "onPM",
@@ -50337,6 +50566,20 @@
     "signature": "onUnmount()",
     "docs": "https://alpaxis.net/docs?p=gsx/3d-scenes#h-events"
   },
+  "onUpdate": {
+    "name": "onUpdate",
+    "type": "event",
+    "params": [
+      "seconds"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "in every turn of the client, more often than pictures are drawn, for weapons and NPCs with this.keepalive = true; seconds since the last one (client 7.048)",
+    "example": "function onCreated() {\n  this.keepalive = true;\n}\n\nfunction onUpdate(seconds) {\n  if (!application::frameupdated) return;\n  this.turned += 90 * seconds;\n  findimg(200).rotation = this.turned * pi / 180;\n}",
+    "class": "Global",
+    "signature": "onUpdate(seconds)",
+    "docs": "https://alpaxis.net/docs?p=gsx/on-update"
+  },
   "onUpdateAni": {
     "name": "onUpdateAni",
     "type": "event",
@@ -50424,6 +50667,89 @@
       "string"
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-events"
+  },
+  "onVRButton": {
+    "name": "onVRButton",
+    "type": "event",
+    "params": [
+      "hand",
+      "button",
+      "down"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "a button of a controller went down or up: hand is 0 for left and 1 for right, button is trigger, grip, lower (A or X), upper (B or Y), stick or menu (client 7.048)",
+    "example": "function onVRButton(hand, button, down) {\n  if (button == \"trigger\" && down) vibratehand(hand, 0.5, 0.05);\n}",
+    "class": "Global",
+    "signature": "onVRButton(hand, button, down)",
+    "paramTypes": [
+      "float",
+      "string",
+      "float"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-events"
+  },
+  "onVREnd": {
+    "name": "onVREnd",
+    "type": "event",
+    "params": [],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "the player does not see the 3D map in a headset any more (client 7.048)",
+    "example": "function onVREnd() {\n  this.lamp.destroy();\n}",
+    "class": "Global",
+    "signature": "onVREnd()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-events"
+  },
+  "onVRGrab": {
+    "name": "onVRGrab",
+    "type": "event",
+    "params": [
+      "hand",
+      "part"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "a grip closed at a part of the 3D map or while the hand pointed at one within 3 meters: hand is 0 for left and 1 for right (client 7.048)",
+    "example": "function onVRGrab(hand, part) {\n  if (part == this.cube) attachtohand(part, hand);\n}",
+    "class": "Global",
+    "signature": "onVRGrab(hand, part)",
+    "paramTypes": [
+      "float",
+      "object"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-events"
+  },
+  "onVRRelease": {
+    "name": "onVRRelease",
+    "type": "event",
+    "params": [
+      "hand",
+      "part"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "the grip that closed at a part opened: hand is 0 for left and 1 for right, part is null when the part is gone (client 7.048)",
+    "example": "function onVRRelease(hand, part) {\n  if (part == this.cube) releasehand(hand);\n}",
+    "class": "Global",
+    "signature": "onVRRelease(hand, part)",
+    "paramTypes": [
+      "float",
+      "object"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-events"
+  },
+  "onVRStart": {
+    "name": "onVRStart",
+    "type": "event",
+    "params": [],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "the player sees the 3D map in a headset now (client 7.048)",
+    "example": "function onVRStart() {\n  setvrmove(\"teleport\");\n}",
+    "class": "Global",
+    "signature": "onVRStart()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-events"
   },
   "onWake": {
     "name": "onWake",
@@ -50554,6 +50880,40 @@
           "x",
           "y"
         ],
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "Returns whether blocking tiles of this layer alone are at a position (x, y in tiles): tilelayers[1].onwall(24, 30). NPCs, chests, players and the height of the layer do not count; false while the layer does not block. Client 7.048 and later.",
+        "class": "TTilesLayer",
+        "signature": "TTilesLayer.onwall(x, y)",
+        "paramTypes": [
+          "float",
+          "float"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer"
+      },
+      {
+        "type": "function",
+        "params": [
+          "x",
+          "y"
+        ],
+        "returns": "boolean",
+        "scope": "serverside",
+        "description": "Returns whether blocking tiles of this layer alone are at a position (x, y in tiles): level.tilelayers[1].onwall(24, 30). NPCs, chests, players and the height of the layer do not count; false while the layer does not block. Client 7.048 and later.",
+        "class": "Tile layer",
+        "signature": "Tile layer.onwall(x, y)",
+        "paramTypes": [
+          "float",
+          "float"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-tile-layer"
+      },
+      {
+        "type": "function",
+        "params": [
+          "x",
+          "y"
+        ],
         "returns": "object",
         "scope": "global",
         "description": "Whether the place blocks.",
@@ -50648,6 +51008,48 @@
           "float"
         ],
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-level"
+      },
+      {
+        "type": "function",
+        "params": [
+          "x",
+          "y",
+          "width",
+          "height"
+        ],
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "Returns whether blocking tiles of this layer alone are in a rectangle (x, y, width and height in tiles): tilelayers[1].onwall2(24, 30, 2, 2). NPCs, chests, players and the height of the layer do not count; false while the layer does not block. Client 7.048 and later.",
+        "class": "TTilesLayer",
+        "signature": "TTilesLayer.onwall2(x, y, width, height)",
+        "paramTypes": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-ttileslayer"
+      },
+      {
+        "type": "function",
+        "params": [
+          "x",
+          "y",
+          "width",
+          "height"
+        ],
+        "returns": "boolean",
+        "scope": "serverside",
+        "description": "Returns whether blocking tiles of this layer alone are in a rectangle (x, y, width and height in tiles): level.tilelayers[1].onwall2(24, 30, 2, 2). NPCs, chests, players and the height of the layer do not count; false while the layer does not block. Client 7.048 and later.",
+        "class": "Tile layer",
+        "signature": "Tile layer.onwall2(x, y, width, height)",
+        "paramTypes": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-tile-layer"
       },
       {
         "type": "function",
@@ -56505,6 +56907,18 @@
     "signature": "realFog(on, maximum, minimum, speed)",
     "docs": "https://alpaxis.net/docs?p=gsx/3d-scenes#h-sky"
   },
+  "recentervr": {
+    "name": "recentervr",
+    "type": "function",
+    "params": [],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "makes the place and direction of a player with a headset the middle of the room (client 7.048)",
+    "example": "recentervr();",
+    "class": "Global",
+    "signature": "recentervr()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+  },
   "recordfile": {
     "name": "recordfile",
     "type": "variable",
@@ -57152,6 +57566,23 @@
     "class": "TUpdatePackage",
     "signature": "reinstall()",
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-objects#h-tupdatepackage"
+  },
+  "releasehand": {
+    "name": "releasehand",
+    "type": "function",
+    "params": [
+      "hand"
+    ],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "lets go of the parts attachtohand() gave a hand; they stay where they are; false when there were none; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "releasehand(\"right\");",
+    "class": "Global",
+    "signature": "releasehand(hand)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-things-in-the-hands"
   },
   "releasemouse": {
     "name": "releasemouse",
@@ -69529,6 +69960,64 @@
       "object"
     ],
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-functions"
+  },
+  "setvrhand": {
+    "name": "setvrhand",
+    "type": "function",
+    "params": [
+      "hand",
+      "model",
+      "closed"
+    ],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "draws a hand of the player in the headset with a .glb file, and with closed while the grip is held; the grip is the origin, the fingers go along +Y and up is +Z; \"\" is the usual hand, \"none\" draws nothing; counts in this map; false for a name that is no hand; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "setvrhand(\"right\", \"glove_right.glb\", \"glove_right_closed.glb\");",
+    "class": "Global",
+    "signature": "setvrhand(hand, model, closed?)",
+    "paramTypes": [
+      "string",
+      "string",
+      "string"
+    ],
+    "optional": [
+      "closed"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-hands-of-your-own"
+  },
+  "setvrmove": {
+    "name": "setvrmove",
+    "type": "function",
+    "params": [
+      "way"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "how players with a headset get around in this map: smooth, teleport or seated; what the player chose in $pref::video::vrmove counts more (client 7.048)",
+    "example": "setvrmove(\"teleport\");",
+    "class": "Global",
+    "signature": "setvrmove(way)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-getting-around"
+  },
+  "setvrscale": {
+    "name": "setvrscale",
+    "type": "function",
+    "params": [
+      "scale"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "how many meters of the 3D map one meter of the room is, 0.05 to 50; 1 in every new map (client 7.048)",
+    "example": "setvrscale(10);",
+    "class": "Global",
+    "signature": "setvrscale(scale)",
+    "paramTypes": [
+      "float"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
   },
   "setx": {
     "name": "setx",
@@ -84077,6 +84566,27 @@
     "readOnly": false,
     "docs": "https://alpaxis.net/docs?p=gs2/all-gui-controls#h-guicontrol"
   },
+  "vibratehand": {
+    "name": "vibratehand",
+    "type": "function",
+    "params": [
+      "hand",
+      "strength",
+      "seconds"
+    ],
+    "returns": "void",
+    "scope": "clientside",
+    "description": "lets the controller in a hand vibrate: strength 0 to 1, 5 seconds at most; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "vibratehand(\"right\", 0.5, 0.1);",
+    "class": "Global",
+    "signature": "vibratehand(hand, strength, seconds)",
+    "paramTypes": [
+      "string",
+      "float",
+      "float"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+  },
   "view": {
     "name": "view",
     "type": "variable",
@@ -84318,6 +84828,176 @@
     "signature": "volume",
     "readOnly": true,
     "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-3d-mesh"
+  },
+  "vractive": {
+    "name": "vractive",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "global",
+    "description": "whether the player sees the 3D map in a headset now (client 7.048)",
+    "example": "if (vractive) recentervr();",
+    "class": "Global",
+    "signature": "vractive",
+    "readOnly": true,
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions",
+    "members": [
+      {
+        "type": "variable",
+        "params": [],
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "whether the player sees the 3D map in a headset now (client 7.048)",
+        "class": "Global",
+        "signature": "vractive",
+        "readOnly": true,
+        "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+      },
+      {
+        "type": "variable",
+        "params": [],
+        "returns": "boolean",
+        "scope": "serverside",
+        "description": "whether the player sees the 3D map in a headset now",
+        "class": "3D player",
+        "signature": "3D player.vractive",
+        "readOnly": true,
+        "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-scripts"
+      }
+    ]
+  },
+  "vravailable": {
+    "name": "vravailable",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "whether the software of a headset is installed; it does not say that the headset is switched on (client 7.048)",
+    "example": "if (vravailable) $pref::video::vr = true;",
+    "class": "Global",
+    "signature": "vravailable",
+    "readOnly": true,
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+  },
+  "vrhand": {
+    "name": "vrhand",
+    "type": "function",
+    "params": [
+      "hand"
+    ],
+    "returns": "object",
+    "scope": "global",
+    "description": "a hand of the player in the 3D map: its place, turn and direction as vrhead() gives them, trigger and grip from 0 to 1, stickx and sticky from -1 to 1, the held buttons as bits (1 trigger, 2 grip, 4 A or X, 8 B or Y, 16 stick, 32 menu), and its speed in meters a second without the walking of the character, speedx, speedy and speedz; null while it is not known; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "temp.h = vrhand(\"right\");",
+    "class": "Global",
+    "signature": "vrhand(hand)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions",
+    "members": [
+      {
+        "type": "function",
+        "params": [
+          "hand"
+        ],
+        "returns": "object",
+        "scope": "clientside",
+        "description": "a hand of the player in the 3D map: its place, turn and direction as vrhead() gives them, trigger and grip from 0 to 1, stickx and sticky from -1 to 1, the held buttons as bits (1 trigger, 2 grip, 4 A or X, 8 B or Y, 16 stick, 32 menu), and its speed in meters a second without the walking of the character, speedx, speedy and speedz; null while it is not known; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+        "class": "Global",
+        "signature": "vrhand(hand)",
+        "paramTypes": [
+          "string"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+      },
+      {
+        "type": "function",
+        "params": [
+          "hand"
+        ],
+        "returns": "object",
+        "scope": "serverside",
+        "description": "where a hand of the player is in the 3D map, \"left\" or 0, \"right\" or 1: an object with x, y, z, turnx, turny and turnz; null while the headset does not know",
+        "class": "3D player",
+        "signature": "3D player.vrhand(hand)",
+        "paramTypes": [
+          "string"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-scripts"
+      }
+    ]
+  },
+  "vrhead": {
+    "name": "vrhead",
+    "type": "function",
+    "params": [],
+    "returns": "object",
+    "scope": "global",
+    "description": "where the head of the player is in the 3D map: an object with x, y, z, turnx, turny, turnz and its direction aheadx, aheady, aheadz; null without a headset (client 7.048)",
+    "example": "temp.h = vrhead();",
+    "class": "Global",
+    "signature": "vrhead()",
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions",
+    "members": [
+      {
+        "type": "function",
+        "params": [],
+        "returns": "object",
+        "scope": "clientside",
+        "description": "where the head of the player is in the 3D map: an object with x, y, z, turnx, turny, turnz and its direction aheadx, aheady, aheadz; null without a headset (client 7.048)",
+        "class": "Global",
+        "signature": "vrhead()",
+        "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "object",
+        "scope": "serverside",
+        "description": "where the head of the player is in the 3D map: an object with x, y, z, turnx, turny and turnz; null without a headset",
+        "class": "3D player",
+        "signature": "3D player.vrhead()",
+        "docs": "https://alpaxis.net/docs?p=gsx/vr-server#h-scripts"
+      }
+    ]
+  },
+  "vrpointer": {
+    "name": "vrpointer",
+    "type": "function",
+    "params": [
+      "hand"
+    ],
+    "returns": "object",
+    "scope": "clientside",
+    "description": "what a hand points at, as mouse3d() gives it: an object with part, x, y, z and distance from the hand, or null; hand is \"left\" or 0, \"right\" or 1 (client 7.048)",
+    "example": "temp.at = vrpointer(\"right\");",
+    "class": "Global",
+    "signature": "vrpointer(hand)",
+    "paramTypes": [
+      "string"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-functions"
+  },
+  "vrteleport3d": {
+    "name": "vrteleport3d",
+    "type": "function",
+    "params": [
+      "allowed"
+    ],
+    "returns": "boolean",
+    "scope": "serverside",
+    "description": "Whether the player can jump from place to place with a headset in a 3D map: player.vrteleport3d(false) forbids it, player.vrteleport3d(true) allows it where the server does not turn it off; without a value as the map says.",
+    "example": "player.vrteleport3d(false);",
+    "class": "Global",
+    "signature": "vrteleport3d(allowed?)",
+    "paramTypes": [
+      "boolean"
+    ],
+    "optional": [
+      "allowed"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "vscrollbar": {
     "name": "vscrollbar",
@@ -87791,6 +88471,45 @@
     "example": "",
     "class": "Global",
     "signature": "$pref::video::useopengl",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
+  },
+  "$pref::video::vr": {
+    "name": "$pref::video::vr",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "Whether 3D maps are shown in the headset of the player, false by default (client 7.048). A script that sets it to true only asks: it stays false until the player says yes, once until the game is closed. Saved with the player's settings.",
+    "example": "",
+    "class": "Global",
+    "signature": "$pref::video::vr",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
+  },
+  "$pref::video::vrmove": {
+    "name": "$pref::video::vrmove",
+    "type": "variable",
+    "params": [],
+    "returns": "string",
+    "scope": "clientside",
+    "description": "How a player with a headset gets around: smooth, teleport or seated; empty, the default, is what the map says with setvrmove() (client 7.048). Saved with the player's settings.",
+    "example": "",
+    "class": "Global",
+    "signature": "$pref::video::vrmove",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
+  },
+  "$pref::video::vrturn": {
+    "name": "$pref::video::vrturn",
+    "type": "variable",
+    "params": [],
+    "returns": "integer",
+    "scope": "clientside",
+    "description": "By how many degrees the stick turns a player with a headset, 0 to 180, 30 by default (client 7.048). 0 turns smoothly. Saved with the player's settings.",
+    "example": "",
+    "class": "Global",
+    "signature": "$pref::video::vrturn",
     "readOnly": false,
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
   },
@@ -92088,6 +92807,23 @@
     ],
     "docs": "https://alpaxis.net/docs?p=gsx/3d-scenes#h-worldeditor"
   },
+  "hidevrpanel": {
+    "name": "hidevrpanel",
+    "type": "function",
+    "params": [
+      "control"
+    ],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "puts a control of showvrpanel() back into the window (client 7.048)",
+    "example": "hidevrpanel(MapWindow);",
+    "class": "Global",
+    "signature": "hidevrpanel(control)",
+    "paramTypes": [
+      "object"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-windows-in-the-room"
+  },
   "lockSelection": {
     "name": "lockSelection",
     "type": "function",
@@ -94185,6 +94921,40 @@
     "class": "GS1",
     "signature": "showfile file;",
     "docs": "https://alpaxis.net/docs?p=gs1/commands#h-pictures-texts-and-animations"
+  },
+  "showvrpanel": {
+    "name": "showvrpanel",
+    "type": "function",
+    "params": [
+      "control",
+      "hand",
+      "x",
+      "y",
+      "z",
+      "width",
+      "turn"
+    ],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "shows a control on a panel of its own in the 3D map, 1 meter wide without width, turned by turn degrees around up; with \"left\" or \"right\" before x it is at that hand, 0.3 meters wide without width; 8 panels at most (client 7.048)",
+    "example": "showvrpanel(MapWindow, \"left\", 0, 0.05, 0.12, 0.25);",
+    "class": "Global",
+    "signature": "showvrpanel(control, hand?, x, y, z, width?, turn?)",
+    "paramTypes": [
+      "object",
+      "string",
+      "float",
+      "float",
+      "float",
+      "float",
+      "float"
+    ],
+    "optional": [
+      "hand",
+      "width",
+      "turn"
+    ],
+    "docs": "https://alpaxis.net/docs?p=gsx/vr#h-windows-in-the-room"
   },
   "setbackpal": {
     "name": "setbackpal",
