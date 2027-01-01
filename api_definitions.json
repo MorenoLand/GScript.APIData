@@ -17721,7 +17721,7 @@
         ],
         "returns": "boolean",
         "scope": "serverside",
-        "description": "Switches the player's client to the 3D view: player.enable3d(scene), without a scene to the server's own (g3dscene).",
+        "description": "Switches the player's client to the 3D view: player.enable3d(scene), without a scene to the server's own (g3dscene). A player who is in a 3D map goes to the other one.",
         "class": "Player",
         "signature": "Player.enable3d(scene?)",
         "paramTypes": [
@@ -48288,7 +48288,7 @@
     ],
     "returns": "void",
     "scope": "global",
-    "description": "NPCs of the player's level. player is the chatting player.",
+    "description": "NPCs of the player's level or 3D map. player is the chatting player.",
     "example": "function onPlayerChats() {\n  temp.request = askai({{\"system\", \"You are a smith. Answer in one sentence.\"}, {\"user\", player.chat}});\n  this.asked.(@request) = player.account;\n}",
     "class": "Global",
     "signature": "onPlayerChats(message)",
@@ -48301,7 +48301,7 @@
         ],
         "returns": "void",
         "scope": "serverside",
-        "description": "NPCs of the player's level. player is the chatting player.",
+        "description": "NPCs of the player's level or 3D map. player is the chatting player.",
         "class": "Global",
         "signature": "onPlayerChats(message)",
         "docs": "https://alpaxis.net/docs?p=gs2/server-events#h-events-raised-per-object"
