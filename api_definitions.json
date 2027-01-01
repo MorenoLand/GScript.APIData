@@ -87670,7 +87670,7 @@
     "params": [],
     "returns": "integer",
     "scope": "clientside",
-    "description": "Frames drawn per second, 21 to 480, 60 by default (0 before client 7.039). 0 and anything up to 20 draw once per game tick. Saved with the player's settings. The game tick does not change, so scripts, timers and movement speed stay the same: your own player and the camera move smoothly between ticks; other players, NPCs, images and projectiles still move at the tick rate.",
+    "description": "Frames drawn per second while $pref::video::vsync is off, 21 to 480, 60 by default (0 before client 7.039). 0 and anything up to 20 draw once per game tick. Saved with the player's settings. The game tick does not change, so scripts, timers and movement speed stay the same: your own player and the camera move smoothly between ticks; other players, NPCs, images and projectiles still move at the tick rate.",
     "example": "",
     "class": "Global",
     "signature": "$pref::video::fps",
@@ -87791,6 +87791,19 @@
     "example": "",
     "class": "Global",
     "signature": "$pref::video::useopengl",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
+  },
+  "$pref::video::vsync": {
+    "name": "$pref::video::vsync",
+    "type": "variable",
+    "params": [],
+    "returns": "boolean",
+    "scope": "clientside",
+    "description": "Whether one frame is drawn for every refresh of the monitor and shown with it, true by default (client 7.048). $pref::video::fps then does not count. Counts at once, in 2D and 3D. Saved with the player's settings.",
+    "example": "",
+    "class": "Global",
+    "signature": "$pref::video::vsync",
     "readOnly": false,
     "docs": "https://alpaxis.net/docs?p=gs2/all-client-functions#h-preferences"
   },
