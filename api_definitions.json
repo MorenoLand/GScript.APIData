@@ -663,21 +663,6 @@
         "class": "Global",
         "signature": "add3d(file, x, y, z)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "file",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "new model part, null for a file that is no model or not on the server; *tree.glb, *pine.glb, *bush.glb and *rock.glb are always there",
-        "class": "3D part",
-        "signature": "3D part.add3d(file, x, y, z)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -867,18 +852,6 @@
         "class": "Global",
         "signature": "addball3d(values...)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "values..."
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the same for a ball, a cylinder, a ramp and a cone",
-        "class": "3D part",
-        "signature": "3D part.addball3d(values...)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -960,23 +933,6 @@
         "class": "Global",
         "signature": "addbox3d(x, y, z, sizex, sizey, sizez)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "sizex",
-          "sizey",
-          "sizez"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "new part; one size counts for all, none is 1",
-        "class": "3D part",
-        "signature": "3D part.addbox3d(x, y, z, sizex, sizey, sizez)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -1091,18 +1047,6 @@
         "class": "Global",
         "signature": "addcone3d(values...)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "values..."
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the same for a ball, a cylinder, a ramp and a cone",
-        "class": "3D part",
-        "signature": "3D part.addcone3d(values...)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -1228,18 +1172,6 @@
         "class": "Global",
         "signature": "addcylinder3d(values...)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "values..."
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the same for a ball, a cylinder, a ramp and a cone",
-        "class": "3D part",
-        "signature": "3D part.addcylinder3d(values...)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -1333,25 +1265,6 @@
         "class": "Global",
         "signature": "adddecal3d(picture, x, y, z, size, normalx, normaly, normalz)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "picture",
-          "x",
-          "y",
-          "z",
-          "size",
-          "normalx",
-          "normaly",
-          "normalz"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "puts a .png on the surfaces there (bullet hole, poster); the normal is that of ray3d, none is the ground; returns a part",
-        "class": "3D part",
-        "signature": "3D part.adddecal3d(picture, x, y, z, size, normalx, normaly, normalz)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -1757,21 +1670,6 @@
         "class": "Global",
         "signature": "addmesh3d(mesh, x, y, z)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "mesh",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "a mesh that scripts build and change, and a part that shows it (GameServer 1.0.173 and client 7.045 or newer): mesh.box3d, ball3d, cylinder3d, extrude3d(outline, path), tube3d(path, radius), revolve3d(profile), grid3d(heights, columns, cell, bottom), cut3d(other, x, y, z), pieces3d(count), push3d, setpoints3d(array, first), settriangles3d(array, first); for holes in walls, digging, ropes; all in Meshes made by scripts",
-        "class": "3D part",
-        "signature": "3D part.addmesh3d(mesh, x, y, z)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -2043,22 +1941,6 @@
         "class": "Global",
         "signature": "addplane3d(x, y, z, sizex, sizey)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "sizex",
-          "sizey"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "new flat part",
-        "class": "3D part",
-        "signature": "3D part.addplane3d(x, y, z, sizex, sizey)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -2744,18 +2626,6 @@
         "class": "Global",
         "signature": "addwedge3d(values...)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "values..."
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the same for a ball, a cylinder, a ramp and a cone",
-        "class": "3D part",
-        "signature": "3D part.addwedge3d(values...)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -4150,39 +4020,7 @@
     "optional": [
       "reach"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "reach"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns what the player aims at in a 3D map: an object with x, y, z, distance, fromx, fromy, fromz, normalx, normaly, normalz (the way the side hit faces) and part or player, neither when nothing is within reach (100 meters when left out): player.aim3d(reach).",
-        "class": "Global",
-        "signature": "aim3d(reach?)",
-        "paramTypes": [
-          "float"
-        ],
-        "optional": [
-          "reach"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "reach"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "what the player looks at or clicked: an object with x y z distance fromx fromy fromz and part or player, neither when nothing is within reach (100)",
-        "class": "3D part",
-        "signature": "3D part.aim3d(reach)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "aindexof": {
     "name": "aindexof",
@@ -7085,42 +6923,7 @@
       "float",
       "float"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "x",
-          "y"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the height of the highest block at a place of the 3D map, or null: blockground3d(blocks, x, y).",
-        "class": "Global",
-        "signature": "blockground3d(blocks, x, y)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "x",
-          "y"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "height of the land there, or null",
-        "class": "3D part",
-        "signature": "3D part.blockground3d(land, x, y)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "blue": {
     "name": "blue",
@@ -7316,7 +7119,7 @@
       "value"
     ],
     "returns": "object",
-    "scope": "serverside",
+    "scope": "global",
     "description": "Returns a value of the player's character in a 3D map, or changes it for this player alone: player.body3d(\"radius\", 1.2). The names are those of the map's element character, such as radius, bodyheight, stepheight, maxslope, eyes, speed, sprint, jumpheight, flyspeed, crouches, swims, flies, weight, height, feet, wheels, moves, lean or walk; an empty value brings back that of the map. Everybody sees it, and another character3d ends it.",
     "example": "player.body3d(\"height\", 3);",
     "class": "Global",
@@ -7328,7 +7131,39 @@
     "optional": [
       "value"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
+    "members": [
+      {
+        "type": "function",
+        "params": [
+          "name",
+          "value"
+        ],
+        "returns": "object",
+        "scope": "serverside",
+        "description": "Returns a value of the player's character in a 3D map, or changes it for this player alone: player.body3d(\"radius\", 1.2). The names are those of the map's element character, such as radius, bodyheight, stepheight, maxslope, eyes, speed, sprint, jumpheight, flyspeed, crouches, swims, flies, weight, height, feet, wheels, moves, lean or walk; an empty value brings back that of the map. Everybody sees it, and another character3d ends it.",
+        "class": "Global",
+        "signature": "body3d(name, value?)",
+        "paramTypes": [
+          "string",
+          "string"
+        ],
+        "optional": [
+          "value"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
+      },
+      {
+        "type": "function",
+        "params": [],
+        "returns": "object",
+        "scope": "clientside",
+        "description": "returns the own character in the 3D map: its place, speed, size, what it touches and what the player presses; values can be changed; null outside of a 3D map with characters",
+        "class": "Global",
+        "signature": "body3d()",
+        "docs": "https://alpaxis.net/docs?p=gsx/3d-character#h-body3d"
+      }
+    ]
   },
   "bodycacheperplayer": {
     "name": "bodycacheperplayer",
@@ -8350,39 +8185,7 @@
     "optional": [
       "group"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "group"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Lets the player move, turn, size and delete the parts of a group of the 3D map with the mouse, or all parts without one: player.build3d(\"house_\" @ player.account).",
-        "class": "Global",
-        "signature": "build3d(group?)",
-        "paramTypes": [
-          "string"
-        ],
-        "optional": [
-          "group"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "group"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player move, turn (Alt), size (Shift) and delete the parts of a group with the mouse; without a group all parts",
-        "class": "3D part",
-        "signature": "3D part.build3d(group)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "buildMaterialMap": {
     "name": "buildMaterialMap",
@@ -8513,23 +8316,6 @@
         "class": "Global",
         "signature": "burst3d(kind, x, y, z, size, color)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "kind",
-          "x",
-          "y",
-          "z",
-          "size",
-          "color"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "particles that fly off once; kinds: fire smoke sparks magic bubbles leaves snow rain",
-        "class": "3D part",
-        "signature": "3D part.burst3d(kind, x, y, z, size, color)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -8812,7 +8598,7 @@
       "seconds"
     ],
     "returns": "boolean",
-    "scope": "serverside",
+    "scope": "global",
     "description": "Leads the player's camera in a 3D map to a place, looking at another: player.camera3d(x, y, z, tox, toy, toz, seconds); player.camera3d(seconds) brings it back.",
     "example": "player.camera3d(20, -20, 12, 0, 0, 5, 3);",
     "class": "Global",
@@ -8874,22 +8660,14 @@
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
       },
       {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "seconds"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "leads the camera there, looking at the second place; player.camera3d(seconds) brings it back",
-        "class": "3D part",
-        "signature": "3D part.camera3d(x, y, z, tox, toy, toz, seconds)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
+        "type": "function",
+        "params": [],
+        "returns": "object",
+        "scope": "clientside",
+        "description": "returns the camera of the 3D map: its place, turn, tilt, roll, distance and field of view; values can be changed; null outside of a 3D map with characters",
+        "class": "Global",
+        "signature": "camera3d()",
+        "docs": "https://alpaxis.net/docs?p=gsx/3d-character#h-camera3d"
       }
     ]
   },
@@ -10731,38 +10509,16 @@
   },
   "character3d": {
     "name": "character3d",
-    "type": "event",
+    "type": "variable",
     "params": [],
-    "returns": "void",
+    "returns": "string",
     "scope": "serverside",
-    "description": "read and write; the name of a character of the map, everybody sees it; an unknown name changes nothing",
+    "description": "The name of the character the player has in a 3D map, one of the map's elements character; a name the map does not have changes nothing.",
     "example": "",
-    "class": "3D part",
-    "signature": "character3d()",
-    "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions",
-    "members": [
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "read and write; the name of a character of the map, everybody sees it; an unknown name changes nothing",
-        "class": "3D part",
-        "signature": "3D part.character3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      },
-      {
-        "type": "variable",
-        "params": [],
-        "returns": "string",
-        "scope": "serverside",
-        "description": "The name of the character the player has in a 3D map, one of the map's elements character; a name the map does not have changes nothing.",
-        "class": "Global",
-        "signature": "character3d",
-        "readOnly": false,
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-variables"
-      }
-    ]
+    "class": "Global",
+    "signature": "character3d",
+    "readOnly": false,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-variables"
   },
   "charat": {
     "name": "charat",
@@ -11109,39 +10865,7 @@
     "optional": [
       "part"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "part"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the part a player who builds has chosen, or null; with a part it chooses that one.",
-        "class": "Global",
-        "signature": "chosen3d(part?)",
-        "paramTypes": [
-          "object"
-        ],
-        "optional": [
-          "part"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "part"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the part a player who builds chose; with a part it chooses that one",
-        "class": "3D part",
-        "signature": "3D part.chosen3d(part)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "clear": {
     "name": "clear",
@@ -13911,39 +13635,7 @@
     "optional": [
       "allowed"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "allowed"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Whether the player can crouch in a 3D map: player.crouch3d(false) forbids it, player.crouch3d(true) allows it; without a value as the map says.",
-        "class": "Global",
-        "signature": "crouch3d(allowed?)",
-        "paramTypes": [
-          "boolean"
-        ],
-        "optional": [
-          "allowed"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "allowed"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "forbids or allows crouching, no argument is as the map says; whether the player crouches",
-        "class": "3D part",
-        "signature": "3D part.crouch3d(allowed)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "crouches3d": {
     "name": "crouches3d",
@@ -13955,29 +13647,7 @@
     "example": "",
     "class": "Global",
     "signature": "crouches3d()",
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Returns whether the player crouches in a 3D map.",
-        "class": "Global",
-        "signature": "crouches3d()",
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "forbids or allows crouching, no argument is as the map says; whether the player crouches",
-        "class": "3D part",
-        "signature": "3D part.crouches3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "css": {
     "name": "css",
@@ -14604,38 +14274,16 @@
   },
   "delay3d": {
     "name": "delay3d",
-    "type": "event",
+    "type": "variable",
     "params": [],
-    "returns": "void",
+    "returns": "float",
     "scope": "serverside",
-    "description": "read only; seconds to the client and back, measured by the server",
+    "description": "How long what the server sends needs to the client of the player and back, in seconds, as the server measured it; 0 while it is not known.",
     "example": "",
-    "class": "3D part",
-    "signature": "delay3d()",
-    "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions",
-    "members": [
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "read only; seconds to the client and back, measured by the server",
-        "class": "3D part",
-        "signature": "3D part.delay3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      },
-      {
-        "type": "variable",
-        "params": [],
-        "returns": "float",
-        "scope": "serverside",
-        "description": "How long what the server sends needs to the client of the player and back, in seconds, as the server measured it; 0 while it is not known.",
-        "class": "Global",
-        "signature": "delay3d",
-        "readOnly": true,
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-variables"
-      }
-    ]
+    "class": "Global",
+    "signature": "delay3d",
+    "readOnly": true,
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-variables"
   },
   "delaymax": {
     "name": "delaymax",
@@ -15873,16 +15521,6 @@
         "class": "Player",
         "signature": "Player.disable3d()",
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-player"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "sends the player back to 2D",
-        "class": "3D part",
-        "signature": "3D part.disable3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -17956,18 +17594,6 @@
           "scene"
         ],
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-objects#h-player"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "sends a player into the map, false when that is not possible",
-        "class": "3D part",
-        "signature": "3D part.enable3d(name)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -18355,29 +17981,7 @@
     "example": "",
     "class": "Global",
     "signature": "endbuild3d()",
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Ends building in the 3D map; returns whether the player built.",
-        "class": "Global",
-        "signature": "endbuild3d()",
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player move, turn (Alt), size (Shift) and delete the parts of a group with the mouse; without a group all parts",
-        "class": "3D part",
-        "signature": "3D part.endbuild3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "endcolor": {
     "name": "endcolor",
@@ -19603,29 +19207,7 @@
     "example": "temp.deep = player.fell3d();",
     "class": "Global",
     "signature": "fell3d()",
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [],
-        "returns": "float",
-        "scope": "serverside",
-        "description": "Returns how many meters deep the player fell before the last landing in a 3D map; for onPlayerLands3d.",
-        "class": "Global",
-        "signature": "fell3d()",
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "how many meters deep the player fell before the last landing",
-        "class": "3D part",
-        "signature": "3D part.fell3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "file": {
     "name": "file",
@@ -20027,57 +19609,7 @@
       "float",
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "x",
-          "y",
-          "z",
-          "toX",
-          "toY",
-          "toZ",
-          "kind"
-        ],
-        "returns": "float",
-        "scope": "serverside",
-        "description": "Fills all blocks between two corners in the 3D map with a kind, or takes them away with an empty one; returns how many changed, -1 for a kind the map does not have.",
-        "class": "Global",
-        "signature": "fillblocks3d(blocks, x, y, z, toX, toY, toZ, kind)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "kind"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "fills between two corners",
-        "class": "3D part",
-        "signature": "3D part.fillblocks3d(land, x, y, z, tox, toy, toz, kind)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "fillcolor": {
     "name": "fillcolor",
@@ -20297,18 +19829,6 @@
         "class": "Global",
         "signature": "find3d(name)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the part with that name, or null",
-        "class": "3D part",
-        "signature": "3D part.find3d(name)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -20410,36 +19930,7 @@
     "paramTypes": [
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "name"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the area (name, x, y, z, sizex, sizey, sizez) of the 3D map of the script's level or player with a name, or null; z is its floor.",
-        "class": "Global",
-        "signature": "findarea3d(name)",
-        "paramTypes": [
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "an area with x y z sizex sizey sizez, or null; z is its floor",
-        "class": "3D part",
-        "signature": "3D part.findarea3d(name)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "findareanpcs": {
     "name": "findareanpcs",
@@ -21719,36 +21210,7 @@
     "paramTypes": [
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "name"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the spot (name, x, y, z, turn) of the 3D map of the script's level or player with a name, or null.",
-        "class": "Global",
-        "signature": "findspot3d(name)",
-        "paramTypes": [
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "a spot with x y z turn, or null",
-        "class": "3D part",
-        "signature": "3D part.findspot3d(name)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "findstructure": {
     "name": "findstructure",
@@ -22656,29 +22118,7 @@
     "example": "",
     "class": "Global",
     "signature": "flies3d()",
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Returns whether the player flies in a 3D map.",
-        "class": "Global",
-        "signature": "flies3d()",
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player fly or ends it, in every map; whether the player flies",
-        "class": "3D part",
-        "signature": "3D part.flies3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "flipped": {
     "name": "flipped",
@@ -22892,39 +22332,7 @@
     "optional": [
       "flies"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "flies"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Lets the player fly in a 3D map, up with Space and down with C: player.fly3d(true); player.fly3d(false) ends it.",
-        "class": "Global",
-        "signature": "fly3d(flies?)",
-        "paramTypes": [
-          "boolean"
-        ],
-        "optional": [
-          "flies"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "flies"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player fly or ends it, in every map; whether the player flies",
-        "class": "3D part",
-        "signature": "3D part.fly3d(flies)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "focus": {
     "name": "focus",
@@ -24879,45 +24287,7 @@
       "float",
       "float"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "string",
-        "scope": "serverside",
-        "description": "Returns the kind of the block at a place of the 3D map, empty for air: getblock3d(blocks, x, y, z), with the name of the blocks line of the map.",
-        "class": "Global",
-        "signature": "getblock3d(blocks, x, y, z)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float",
-          "float"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "reads or puts a block of the blocks line with that name; \"\" is air",
-        "class": "3D part",
-        "signature": "3D part.getblock3d(land, x, y, z)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "getbounds": {
     "name": "getbounds",
@@ -29982,41 +29352,7 @@
       "float",
       "float"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the height of the highest solid part of the 3D map at a place, or of the highest below z; null when there is none.",
-        "class": "Global",
-        "signature": "ground3d(x, y, z)",
-        "paramTypes": [
-          "float",
-          "float",
-          "float"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the height of the highest solid part there, or null; with a third number the highest one below it",
-        "class": "3D part",
-        "signature": "3D part.ground3d(x, y)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "group": {
     "name": "group",
@@ -30046,36 +29382,7 @@
     "paramTypes": [
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "name"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the parts of a group of the 3D map of the script's level or player, those of the groups inside of it included.",
-        "class": "Global",
-        "signature": "group3d(name)",
-        "paramTypes": [
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name"
-        ],
-        "returns": "array",
-        "scope": "serverside",
-        "description": "list of the parts of a group and the groups inside of it",
-        "class": "3D part",
-        "signature": "3D part.group3d(name)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "groupnum": {
     "name": "groupnum",
@@ -32181,20 +31488,6 @@
         "class": "Global",
         "signature": "hits3d(one, other, hits)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "one",
-          "other",
-          "hits"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "whether two hit groups stop each other; with false they go through each other, with true not any more",
-        "class": "3D part",
-        "signature": "3D part.hits3d(one, other, hits)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -36654,68 +35947,7 @@
       "toy",
       "toz"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "kind",
-          "one",
-          "other",
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz"
-        ],
-        "returns": "integer",
-        "scope": "serverside",
-        "description": "Joins two solid parts of the 3D map, one of them with a mass, where they are now: weld, hinge (x, y, z and its axis), ball (x, y, z), rope or spring (from x, y, z on the first to the other three on the second). Returns the joint's number, 0 when that is not possible.",
-        "class": "Global",
-        "signature": "joint3d(kind, one, other, x?, y?, z?, tox?, toy?, toz?)",
-        "paramTypes": [
-          "string",
-          "object",
-          "object",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float"
-        ],
-        "optional": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "kind",
-          "one",
-          "other",
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "joins two solid parts, one with a mass: weld, hinge (point, axis), ball (point), rope or spring (point on each); returns its number, 0 when it fails",
-        "class": "3D part",
-        "signature": "3D part.joint3d(kind, one, other, x, y, z, tox, toy, toz)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "jpegquality": {
     "name": "jpegquality",
@@ -40100,45 +39332,7 @@
       "float",
       "float"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "text",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Adds the parts of a text of save3d to the 3D map, moved by x, y and z, and returns them; null when the text is damaged.",
-        "class": "Global",
-        "signature": "load3d(text, x, y, z)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float",
-          "float"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "text",
-          "x",
-          "y",
-          "z"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "adds the parts of such a text, moved that far, and gives their list; null for a damaged text",
-        "class": "3D part",
-        "signature": "3D part.load3d(text, x, y, z)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "loadaccount": {
     "name": "loadaccount",
@@ -40169,39 +39363,7 @@
       "string",
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "text"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Brings back the changes of a text of saveblocks3d; returns false when it is damaged.",
-        "class": "Global",
-        "signature": "loadblocks3d(blocks, text)",
-        "paramTypes": [
-          "string",
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "text"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the changes as text, and back",
-        "class": "3D part",
-        "signature": "3D part.loadblocks3d(land, text)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "loadclass": {
     "name": "loadclass",
@@ -41282,19 +40444,6 @@
         "class": "Global",
         "signature": "look3d(name, value)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "name",
-          "value"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "changes light or sky for all: sunangle sunturn suncolor sunpower ambient fog fogstart fogend skycolor horizon clouds rain snow wind windturn lightning saturation contrast brightness tint fov sky glow creases reflections cutaway cutawayedge cutawaycolor; without a value it gives the present one",
-        "class": "3D part",
-        "signature": "3D part.look3d(name, value)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -43516,45 +42665,7 @@
     "optional": [
       "force"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "joint",
-          "speed",
-          "force"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Drives a hinge of the 3D map, given by its number or name: degrees a second, and how strong (1000 when left out, 0 lets it turn freely).",
-        "class": "Global",
-        "signature": "motor3d(joint, speed, force?)",
-        "paramTypes": [
-          "object",
-          "float",
-          "float"
-        ],
-        "optional": [
-          "force"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "joint",
-          "speed",
-          "force"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "drives a hinge in degrees a second; takes a joint away",
-        "class": "3D part",
-        "signature": "3D part.motor3d(joint, speed, force)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "mouse3d": {
     "name": "mouse3d",
@@ -44568,21 +43679,6 @@
         "class": "Global",
         "signature": "near3d(x, y, z, radius)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "radius"
-        ],
-        "returns": "array",
-        "scope": "serverside",
-        "description": "list of parts, the nearest first",
-        "class": "3D part",
-        "signature": "3D part.near3d(x, y, z, radius)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -44670,16 +43766,6 @@
         "class": "Global",
         "signature": "newmesh3d(data)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "a mesh that scripts build and change, and a part that shows it (GameServer 1.0.173 and client 7.045 or newer): mesh.box3d, ball3d, cylinder3d, extrude3d(outline, path), tube3d(path, radius), revolve3d(profile), grid3d(heights, columns, cell, bottom), cut3d(other, x, y, z), pieces3d(count), push3d, setpoints3d(array, first), settriangles3d(array, first); for holes in walls, digging, ropes; all in Meshes made by scripts",
-        "class": "3D part",
-        "signature": "3D part.newmesh3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -44867,49 +43953,7 @@
       "z",
       "seed"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "seed"
-        ],
-        "returns": "float",
-        "scope": "serverside",
-        "description": "Returns smooth noise from 0 to 1, always the same for the same place and seed: noise3d(x, y, z, seed). It changes from one whole number to the next.",
-        "class": "Global",
-        "signature": "noise3d(x, y, z?, seed?)",
-        "paramTypes": [
-          "float",
-          "float",
-          "float",
-          "float"
-        ],
-        "optional": [
-          "z",
-          "seed"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "seed"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "smooth noise from 0 to 1, always the same for the same numbers",
-        "class": "3D part",
-        "signature": "3D part.noise3d(x, y, z, seed)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "nopkzone": {
     "name": "nopkzone",
@@ -53313,57 +52357,7 @@
     "optional": [
       "swims"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "swims"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns the corners of the way over the ground between two places of the 3D map for the feet of somebody who walks and swims, as a list of objects with x, y and z; null when there is none. With false for swims it stays out of deep water.",
-        "class": "Global",
-        "signature": "path3d(x, y, z, tox, toy, toz, swims?)",
-        "paramTypes": [
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "boolean"
-        ],
-        "optional": [
-          "swims"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "swims"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the way on foot or swimming between two places as a list of corners with x y z, or null",
-        "class": "3D part",
-        "signature": "3D part.path3d(x, y, z, tox, toy, toz, swims)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "patrolpath": {
     "name": "patrolpath",
@@ -53924,16 +52918,6 @@
         "class": "3D mesh",
         "signature": "3D mesh.place3d(x, y, z, turnx, turny, turnz, size)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-meshes#h-changing-and-cutting"
-      },
-      {
-        "type": "event",
-        "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "where the player is: an object with x y z turn, or null",
-        "class": "3D part",
-        "signature": "3D part.place3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       },
       {
         "type": "function",
@@ -54866,23 +53850,6 @@
         "class": "Global",
         "signature": "playsound3d(file, x, y, z, radius, volume)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "file",
-          "x",
-          "y",
-          "z",
-          "radius",
-          "volume"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "a .wav file once for everybody in the map; radius 30 meters and volume 1 when left out",
-        "class": "3D part",
-        "signature": "3D part.playsound3d(file, x, y, z, radius, volume)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -56867,44 +55834,7 @@
     "example": "temp.chest = player.ragdoll3d();",
     "class": "Global",
     "signature": "ragdoll3d()",
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Lets the player fall over in the 3D map until player.stand3d(); returns the chest of the falling figure, which can be pushed, or null.",
-        "class": "Global",
-        "signature": "ragdoll3d()",
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "turn",
-          "group",
-          "character"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the player falls over until player.stand3d(); returns the chest, which can be pushed",
-        "class": "3D part",
-        "signature": "3D part.ragdoll3d(x?, y?, z?, turn?, group?, character?)",
-        "optional": [
-          "x",
-          "y",
-          "z",
-          "turn",
-          "group",
-          "character"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "randfloat": {
     "name": "randfloat",
@@ -57394,23 +56324,6 @@
         "class": "Global",
         "signature": "ray3d(x, y, z, tox, toy, toz)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the first solid part on the line, as an object with part x y z normalx normaly normalz distance, or null",
-        "class": "3D part",
-        "signature": "3D part.ray3d(x, y, z, tox, toy, toz)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -61847,36 +60760,7 @@
     "paramTypes": [
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "group"
-        ],
-        "returns": "string",
-        "scope": "serverside",
-        "description": "Returns the parts of a group of the 3D map, or all of them, as text for load3d; without classes and scripts.",
-        "class": "Global",
-        "signature": "save3d(group)",
-        "paramTypes": [
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "group"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the parts of a group as text, all parts without one; no classes and scripts",
-        "class": "3D part",
-        "signature": "3D part.save3d(group)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "saveaccount": {
     "name": "saveaccount",
@@ -61926,36 +60810,7 @@
     "paramTypes": [
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks"
-        ],
-        "returns": "string",
-        "scope": "serverside",
-        "description": "Returns what scripts changed on the blocks of the 3D map, as text for loadblocks3d.",
-        "class": "Global",
-        "signature": "saveblocks3d(blocks)",
-        "paramTypes": [
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the changes as text, and back",
-        "class": "3D part",
-        "signature": "3D part.saveblocks3d(land)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "savegreyscale": {
     "name": "savegreyscale",
@@ -63915,7 +62770,7 @@
     "type": "function",
     "params": [],
     "returns": "object",
-    "scope": "serverside",
+    "scope": "global",
     "description": "Returns the part of the 3D map the player sits on, or null.",
     "example": "",
     "class": "Global",
@@ -63933,14 +62788,14 @@
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
       },
       {
-        "type": "event",
+        "type": "function",
         "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player stand up; the part the player sits on, or null",
-        "class": "3D part",
-        "signature": "3D part.seat3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
+        "returns": "object",
+        "scope": "clientside",
+        "description": "returns the part of the 3D map this player sits on, or null",
+        "class": "Global",
+        "signature": "seat3d()",
+        "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-vehicles-of-the-client"
       }
     ]
   },
@@ -65851,48 +64706,7 @@
       "float",
       "string"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "x",
-          "y",
-          "z",
-          "kind"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Puts a block of a kind at a place of the 3D map, or takes it away with an empty kind; returns whether something changed: setblock3d(blocks, x, y, z, kind).",
-        "class": "Global",
-        "signature": "setblock3d(blocks, x, y, z, kind)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float",
-          "float",
-          "string"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "x",
-          "y",
-          "z",
-          "kind"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "reads or puts a block of the blocks line with that name; \"\" is air",
-        "class": "3D part",
-        "signature": "3D part.setblock3d(land, x, y, z, kind)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "setbody": {
     "name": "setbody",
@@ -71113,45 +69927,7 @@
     "optional": [
       "value"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "shader",
-          "name",
-          "value"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns a value of a shader of the 3D map, or changes it for everybody there: shader3d(shader, name, value), a number or an array of up to four numbers. A value has as many numbers as in the map; null when there is no such shader or value.",
-        "class": "Global",
-        "signature": "shader3d(shader, name, value?)",
-        "paramTypes": [
-          "string",
-          "string",
-          "object"
-        ],
-        "optional": [
-          "value"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "shader",
-          "name",
-          "value"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "changes a value of a shader of the map: shader3d(\"glasswall\", \"power\", 0.2)",
-        "class": "3D part",
-        "signature": "3D part.shader3d(shader, name, value)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "shadow": {
     "name": "shadow",
@@ -71381,23 +70157,6 @@
         "class": "Global",
         "signature": "shake3d(x, y, z, power, seconds, radius)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "power",
-          "seconds",
-          "radius"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "shakes the cameras near a place; power 1 is a heavy explosion",
-        "class": "3D part",
-        "signature": "3D part.shake3d(x, y, z, power, seconds, radius)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -71499,58 +70258,7 @@
       "amount",
       "kind"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "blocks",
-          "x",
-          "y",
-          "z",
-          "radius",
-          "amount",
-          "kind"
-        ],
-        "returns": "float",
-        "scope": "serverside",
-        "description": "Digs (amount below 0) or raises (above 0) the ground of the 3D map in a ball: shapeblocks3d(blocks, x, y, z, radius, amount, kind). An amount of 1 or -1 does it at once, a smaller one little by little on smooth ground; returns how many blocks changed.",
-        "class": "Global",
-        "signature": "shapeblocks3d(blocks, x, y, z, radius, amount?, kind?)",
-        "paramTypes": [
-          "string",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "string"
-        ],
-        "optional": [
-          "amount",
-          "kind"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "land",
-          "x",
-          "y",
-          "z",
-          "radius",
-          "amount",
-          "kind"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "digs (amount below 0) or raises (above 0) in a ball; -1 and 1 at once",
-        "class": "3D part",
-        "signature": "3D part.shapeblocks3d(land, x, y, z, radius, amount, kind)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "shapeobject": {
     "name": "shapeobject",
@@ -72116,61 +70824,7 @@
       "radius",
       "group"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "radius",
-          "group"
-        ],
-        "returns": "object",
-        "scope": "serverside",
-        "description": "Returns what a shot of the player meets first in a 3D map, a part or another player, where the player saw them when shooting: an object as of sweepball3d with part or player, or null: player.shoot3d(x, y, z, tox, toy, toz, radius, group). Without a radius it is a line; with a group it goes through what hits3d says.",
-        "class": "Global",
-        "signature": "shoot3d(x, y, z, tox, toy, toz, radius?, group?)",
-        "paramTypes": [
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "float",
-          "string"
-        ],
-        "optional": [
-          "radius",
-          "group"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "radius",
-          "group"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the first part or other player a shot of the player meets, where the player saw them: an object as of sweepball3d with part or player, or null; for own weapons. aim3d always counts like that, ray3d and the sweeps in onPlayerClicks3d, onClick3d and onPrompt3d; settings rewind=0.25 is the limit in seconds, 0 turns it off",
-        "class": "3D part",
-        "signature": "3D part.shoot3d(x, y, z, tox, toy, toz, radius, group)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "shootarrow": {
     "name": "shootarrow",
@@ -74077,7 +72731,7 @@
       "z"
     ],
     "returns": "boolean",
-    "scope": "serverside",
+    "scope": "global",
     "description": "Lets the player sit on a part of the 3D map, at a place seen from the middle of the part or on its top: player.sit3d(part, x, y, z). The first one on a part with drive drives it.",
     "example": "",
     "class": "Global",
@@ -74122,19 +72776,30 @@
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
       },
       {
-        "type": "event",
+        "type": "function",
         "params": [
           "part",
           "x",
           "y",
           "z"
         ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "puts the player on a part, x y z seen from its middle; the first one on a part with drive drives it; Space stands up and runs onStand3d on the part",
-        "class": "3D part",
-        "signature": "3D part.sit3d(part, x, y, z)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "lets this player sit down on a part that this client added; x y z is the place of the seat seen from the part; one with drive is driven",
+        "class": "Global",
+        "signature": "sit3d(part, x?, y?, z?)",
+        "paramTypes": [
+          "object",
+          "float",
+          "float",
+          "float"
+        ],
+        "optional": [
+          "x",
+          "y",
+          "z"
+        ],
+        "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-vehicles-of-the-client"
       }
     ]
   },
@@ -76020,7 +74685,7 @@
     "type": "function",
     "params": [],
     "returns": "boolean",
-    "scope": "serverside",
+    "scope": "global",
     "description": "Lets the player stand up from a part of the 3D map; returns whether the player sat.",
     "example": "player.stand3d();",
     "class": "Global",
@@ -76038,14 +74703,14 @@
         "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
       },
       {
-        "type": "event",
+        "type": "function",
         "params": [],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "lets the player stand up; the part the player sits on, or null",
-        "class": "3D part",
-        "signature": "3D part.stand3d()",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
+        "returns": "boolean",
+        "scope": "clientside",
+        "description": "lets this player stand up from a part that this client added",
+        "class": "Global",
+        "signature": "stand3d()",
+        "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-vehicles-of-the-client"
       }
     ]
   },
@@ -77808,25 +76473,6 @@
         "class": "Global",
         "signature": "sweepball3d(x, y, z, tox, toy, toz, radius, group)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "radius",
-          "group"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the first solid part a ball or box meets on its way (at most 200 m), as an object with part x y z hitx hity hitz normalx normaly normalz distance (x y z is its middle), or null; what it is in from the beginning counts with distance 0; group is left out or a hit group",
-        "class": "3D part",
-        "signature": "3D part.sweepball3d(x, y, z, tox, toy, toz, radius, group)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -77935,28 +76581,6 @@
         "class": "Global",
         "signature": "sweepbox3d(x, y, z, tox, toy, toz, sizex, sizey, sizez, turnz, group)",
         "docs": "https://alpaxis.net/docs?p=gsx/3d-client#h-functions"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "tox",
-          "toy",
-          "toz",
-          "sizex",
-          "sizey",
-          "sizez",
-          "turnz",
-          "group"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "the first solid part a ball or box meets on its way (at most 200 m), as an object with part x y z hitx hity hitz normalx normaly normalz distance (x y z is its middle), or null; what it is in from the beginning counts with distance 0; group is left out or a hit group",
-        "class": "3D part",
-        "signature": "3D part.sweepbox3d(x, y, z, tox, toy, toz, sizex, sizey, sizez, turnz, group)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
       }
     ]
   },
@@ -77991,39 +76615,7 @@
     "optional": [
       "seconds"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "seconds"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Lets the right arm of the player's character swing once in a 3D map, also while the player walks: player.swing3d(seconds), 0.35 when left out. Everybody sees it, with every model that has an arm.",
-        "class": "Global",
-        "signature": "swing3d(seconds?)",
-        "paramTypes": [
-          "float"
-        ],
-        "optional": [
-          "seconds"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "seconds"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "swings the right arm once, with what hangs on it, also while walking; 0.35 seconds when left out; needs no animation",
-        "class": "3D part",
-        "signature": "3D part.swing3d(seconds)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "switchyandzaxis": {
     "name": "switchyandzaxis",
@@ -81991,36 +80583,7 @@
     "paramTypes": [
       "float"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "hour"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Gives the 3D map the light of an hour from 0 to 24, with the moon at night.",
-        "class": "Global",
-        "signature": "timeofday3d(hour)",
-        "paramTypes": [
-          "float"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "hour"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "light of an hour from 0 to 24, night included",
-        "class": "3D part",
-        "signature": "3D part.timeofday3d(hour)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "timeout": {
     "name": "timeout",
@@ -83616,36 +82179,7 @@
     "paramTypes": [
       "object"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "joint"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Takes a joint of the 3D map away, given by its number or name.",
-        "class": "Global",
-        "signature": "unjoint3d(joint)",
-        "paramTypes": [
-          "object"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "joint"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "drives a hinge in degrees a second; takes a joint away",
-        "class": "3D part",
-        "signature": "3D part.unjoint3d(joint)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "unloadmovie": {
     "name": "unloadmovie",
@@ -85557,39 +84091,7 @@
     "optional": [
       "kind"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "kind"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "How the player sees a 3D map: player.view3d(\"first\") from the eyes of the character, where the mouse turns the view, player.view3d(\"free\") from behind it; without a value as the map says.",
-        "class": "Global",
-        "signature": "view3d(kind?)",
-        "paramTypes": [
-          "string"
-        ],
-        "optional": [
-          "kind"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "first"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "first person: the mouse turns the view, clicks go to the middle; \"free\" is from behind, no argument is as the map says (settings view=first)",
-        "class": "3D part",
-        "signature": "3D part.view3d(first)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "viewdir": {
     "name": "viewdir",
@@ -86231,48 +84733,7 @@
     "optional": [
       "turn"
     ],
-    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps",
-    "members": [
-      {
-        "type": "function",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "turn"
-        ],
-        "returns": "boolean",
-        "scope": "serverside",
-        "description": "Puts the player somewhere in the 3D map: player.warp3d(x, y, z, turn).",
-        "class": "Global",
-        "signature": "warp3d(x, y, z, turn?)",
-        "paramTypes": [
-          "float",
-          "float",
-          "float",
-          "float"
-        ],
-        "optional": [
-          "turn"
-        ],
-        "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
-      },
-      {
-        "type": "event",
-        "params": [
-          "x",
-          "y",
-          "z",
-          "turn"
-        ],
-        "returns": "void",
-        "scope": "serverside",
-        "description": "puts the player there",
-        "class": "3D part",
-        "signature": "3D part.warp3d(x, y, z, turn)",
-        "docs": "https://alpaxis.net/docs?p=gsx/3d-in-short#h-functions"
-      }
-    ]
+    "docs": "https://alpaxis.net/docs?p=gs2/all-server-functions#h-3d-maps"
   },
   "warpto": {
     "name": "warpto",
