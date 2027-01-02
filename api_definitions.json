@@ -26958,7 +26958,7 @@
     "params": [],
     "returns": "string",
     "scope": "clientside",
-    "description": "Platform name (win, linux, mac, android, or web in a browser).",
+    "description": "Platform name (win, linux, mac, android, ios, or web in a browser).",
     "example": "if (getplatform() != \"android\") return;",
     "class": "Global",
     "signature": "getplatform()",
