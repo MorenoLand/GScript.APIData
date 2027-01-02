@@ -88603,7 +88603,7 @@
     "params": [],
     "returns": "boolean",
     "scope": "clientside",
-    "description": "Whether one frame is drawn for every refresh of the monitor and shown with it, true by default (client 7.048). $pref::video::fps then does not count. Counts at once, in 2D and 3D. Saved with the player's settings.",
+    "description": "Whether one frame is drawn for every refresh of the monitor and shown with it (client 7.048), false by default (true in 7.048). $pref::video::fps then does not count. Counts at once, in 2D and 3D. Saved with the player's settings.",
     "example": "",
     "class": "Global",
     "signature": "$pref::video::vsync",
